@@ -1,0 +1,80 @@
+{
+  "baseline_sorted_json": {
+    "original": "fec7f1c294cdc6f7fb641c93e883042237b72957e4a086ff9a356fa8091243d2",
+    "paraphrased": "8918196dc59ccf86b9ab6d1b402c059d15012ea6b8058bcde0ed4d7f0ea6a0b6",
+    "reordered": "fec7f1c294cdc6f7fb641c93e883042237b72957e4a086ff9a356fa8091243d2"
+  },
+  "cases": {
+    "baseline": {
+      "comparison": "BASELINE",
+      "hold_reason": null,
+      "receipt_sha256": "d4690d3aa5699a72c133b1baa1ce0b3bd2d8e49d82c66c8e2d56905f6ad02de4",
+      "receipt_status": "VALIDATED_EVIDENCE",
+      "semantic_sha256": "54c91e3c680ac7bdf84b2453cb6524970d14e8aa388a132406e1d84ba633f8e6",
+      "source_sha256": "11adb223bb988ce2b577f6649668c021a960b6f62b0f2741dfd7c888e0175da5"
+    },
+    "changed_phase": {
+      "comparison": "CHANGED_MEANING",
+      "hold_reason": null,
+      "receipt_sha256": "02020bdba5d05cebd8f05815330c30359f094c5e84e2201438353c89987a993e",
+      "receipt_status": "VALIDATED_EVIDENCE",
+      "semantic_sha256": "88ee6db6b5123969668a8faa8a01196b5b52f0e2f39d7b8f70917eb288b0f1a8",
+      "source_sha256": "a96e25dc8f3961357b163ec1fa85c30c51eb8a8a2cd0bcae3fe6f078d541e430"
+    },
+    "internal_contradiction": {
+      "comparison": "HOLD",
+      "hold_reason": "source contains contradictory claims",
+      "receipt_sha256": "6519105feb7380ad5535c20400dc94629d9b6b0848ed986406036c414f21c5c7",
+      "receipt_status": "HOLD",
+      "semantic_sha256": null,
+      "source_sha256": "56e328c237c2f3a58b560c47c0f836408a5c3d34fd83cc7f53ab547412b60c7a"
+    },
+    "model_drift": {
+      "comparison": "HOLD",
+      "hold_reason": "model claims do not exactly cover independently validated source",
+      "receipt_sha256": "0581ac5df2b81b16052720bf693c0c44e9d78d227c304a59ce8c7c6b0b6d7fc2",
+      "receipt_status": "HOLD",
+      "semantic_sha256": null,
+      "source_sha256": "11adb223bb988ce2b577f6649668c021a960b6f62b0f2741dfd7c888e0175da5"
+    },
+    "model_variation": {
+      "comparison": "MATCH",
+      "hold_reason": null,
+      "receipt_sha256": "a70c574b497d8c42912e8b51a0ade622e9900b650778259b92c2b7315e08879f",
+      "receipt_status": "VALIDATED_EVIDENCE",
+      "semantic_sha256": "54c91e3c680ac7bdf84b2453cb6524970d14e8aa388a132406e1d84ba633f8e6",
+      "source_sha256": "11adb223bb988ce2b577f6649668c021a960b6f62b0f2741dfd7c888e0175da5"
+    },
+    "opposite": {
+      "comparison": "CONTRADICTION",
+      "hold_reason": null,
+      "receipt_sha256": "0cc7188747a2cecc3c17f0599275db74fafae6323670d80b50a55763bab36300",
+      "receipt_status": "VALIDATED_EVIDENCE",
+      "semantic_sha256": "d2f5dd0a8480fdb3da119807fc35fe10eee64f965dd23b9b54aa4670fcb1e687",
+      "source_sha256": "e150bdf1109482a71843ca32740415ee2a784308e232fd1c6edf9307723ac695"
+    },
+    "paraphrase": {
+      "comparison": "MATCH",
+      "hold_reason": null,
+      "receipt_sha256": "f6631fd8a8513e9c2f588082dd1fef7806e92945c16dd7e5cfd3cbe5b5b6c55c",
+      "receipt_status": "VALIDATED_EVIDENCE",
+      "semantic_sha256": "54c91e3c680ac7bdf84b2453cb6524970d14e8aa388a132406e1d84ba633f8e6",
+      "source_sha256": "79d16ea8c8dfbcc2fd0ababf6747ed199ae6c9a43b9003c16be6840a06e35977"
+    },
+    "unsupported_exception": {
+      "comparison": "HOLD",
+      "hold_reason": "unrecognized or ambiguous source sentence at line 2",
+      "receipt_sha256": "7003155379230584302aea57b3563245bce3ec3704961380e7a34e02fccca1dd",
+      "receipt_status": "HOLD",
+      "semantic_sha256": null,
+      "source_sha256": "dc200655ff848063dbf04bf5c09f8505e9354744f8c89be6d766fc95bd27d3d6"
+    }
+  },
+  "note": "Synthetic observations only. Demo pins are computed locally, not independently trusted production anchors.",
+  "policy_sha256": "e01ade54985c8866918298e0e18e90a80bb66d3ffa0a124bddf5e2304cbb2f7a",
+  "reference_commit": "c58cfb16242ef9ea5ddfcd32f8b70bc189584548",
+  "replay": [
+    "OBSERVED_EVIDENCE",
+    "REPLAY_NOOP"
+  ]
+}

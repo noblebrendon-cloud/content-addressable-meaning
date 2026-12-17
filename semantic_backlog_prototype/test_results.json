@@ -1,0 +1,327 @@
+{
+  "actual_model_calls": 0,
+  "canonical_combinations": 432,
+  "command": "python -B -m unittest -v",
+  "disposition": "non-authoritative synthetic research evidence",
+  "errors": 0,
+  "failures": 0,
+  "generated_variants": 1296,
+  "passed": 62,
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "python": "3.13.5",
+  "runtime_seconds": 2.285,
+  "skipped": 0,
+  "test_results": [
+    {
+      "class": "test_semantic_backlog.SemanticTests.test_added_removed_claims",
+      "status": "ok",
+      "test": "test_added_removed_claims"
+    },
+    {
+      "class": "test_semantic_backlog.SemanticTests.test_alias_coverage_each_declared_synonym",
+      "status": "ok",
+      "test": "test_alias_coverage_each_declared_synonym"
+    },
+    {
+      "class": "test_semantic_backlog.SemanticTests.test_authority_is_never_granted",
+      "status": "ok",
+      "test": "test_authority_is_never_granted"
+    },
+    {
+      "class": "test_semantic_backlog.SemanticTests.test_bad_pin_format_rejected",
+      "status": "ok",
+      "test": "test_bad_pin_format_rejected"
+    },
+    {
+      "class": "test_semantic_backlog.SemanticTests.test_baseline_paraphrase_differs",
+      "status": "ok",
+      "test": "test_baseline_paraphrase_differs"
+    },
+    {
+      "class": "test_semantic_backlog.SemanticTests.test_baseline_reference_serialization",
+      "status": "ok",
+      "test": "test_baseline_reference_serialization"
+    },
+    {
+      "class": "test_semantic_backlog.SemanticTests.test_baseline_reordered_json_matches",
+      "status": "ok",
+      "test": "test_baseline_reordered_json_matches"
+    },
+    {
+      "class": "test_semantic_backlog.SemanticTests.test_canonical_array_order_not_implicitly_erased",
+      "status": "ok",
+      "test": "test_canonical_array_order_not_implicitly_erased"
+    },
+    {
+      "class": "test_semantic_backlog.SemanticTests.test_canonical_golden_bytes",
+      "status": "ok",
+      "test": "test_canonical_golden_bytes"
+    },
+    {
+      "class": "test_semantic_backlog.SemanticTests.test_canonical_invalid_types",
+      "status": "ok",
+      "test": "test_canonical_invalid_types"
+    },
+    {
+      "class": "test_semantic_backlog.SemanticTests.test_canonical_nested_key_order",
+      "status": "ok",
+      "test": "test_canonical_nested_key_order"
+    },
+    {
+      "class": "test_semantic_backlog.SemanticTests.test_case_whitespace_and_line_endings",
+      "status": "ok",
+      "test": "test_case_whitespace_and_line_endings"
+    },
+    {
+      "class": "test_semantic_backlog.SemanticTests.test_changed_action",
+      "status": "ok",
+      "test": "test_changed_action"
+    },
+    {
+      "class": "test_semantic_backlog.SemanticTests.test_changed_actor",
+      "status": "ok",
+      "test": "test_changed_actor"
+    },
+    {
+      "class": "test_semantic_backlog.SemanticTests.test_changed_modality",
+      "status": "ok",
+      "test": "test_changed_modality"
+    },
+    {
+      "class": "test_semantic_backlog.SemanticTests.test_changed_phase",
+      "status": "ok",
+      "test": "test_changed_phase"
+    },
+    {
+      "class": "test_semantic_backlog.SemanticTests.test_changed_target",
+      "status": "ok",
+      "test": "test_changed_target"
+    },
+    {
+      "class": "test_semantic_backlog.SemanticTests.test_cross_process_hashseed_determinism",
+      "status": "ok",
+      "test": "test_cross_process_hashseed_determinism"
+    },
+    {
+      "class": "test_semantic_backlog.SemanticTests.test_cross_revision_contradiction",
+      "status": "ok",
+      "test": "test_cross_revision_contradiction"
+    },
+    {
+      "class": "test_semantic_backlog.SemanticTests.test_domains_are_separated",
+      "status": "ok",
+      "test": "test_domains_are_separated"
+    },
+    {
+      "class": "test_semantic_backlog.SemanticTests.test_duplicate_source_occurrences_preserved",
+      "status": "ok",
+      "test": "test_duplicate_source_occurrences_preserved"
+    },
+    {
+      "class": "test_semantic_backlog.SemanticTests.test_empty_source_holds",
+      "status": "ok",
+      "test": "test_empty_source_holds"
+    },
+    {
+      "class": "test_semantic_backlog.SemanticTests.test_exact_replay_idempotent",
+      "status": "ok",
+      "test": "test_exact_replay_idempotent"
+    },
+    {
+      "class": "test_semantic_backlog.SemanticTests.test_exhaustive_controlled_claim_space",
+      "status": "ok",
+      "test": "test_exhaustive_controlled_claim_space"
+    },
+    {
+      "class": "test_semantic_backlog.SemanticTests.test_fully_coherent_forgery_requires_independent_anchor",
+      "status": "ok",
+      "test": "test_fully_coherent_forgery_requires_independent_anchor"
+    },
+    {
+      "class": "test_semantic_backlog.SemanticTests.test_held_candidate_cannot_match",
+      "status": "ok",
+      "test": "test_held_candidate_cannot_match"
+    },
+    {
+      "class": "test_semantic_backlog.SemanticTests.test_held_replay_noop",
+      "status": "ok",
+      "test": "test_held_replay_noop"
+    },
+    {
+      "class": "test_semantic_backlog.SemanticTests.test_hold_preserves_malformed_model_bytes",
+      "status": "ok",
+      "test": "test_hold_preserves_malformed_model_bytes"
+    },
+    {
+      "class": "test_semantic_backlog.SemanticTests.test_implementation_file_hash_is_bound",
+      "status": "ok",
+      "test": "test_implementation_file_hash_is_bound"
+    },
+    {
+      "class": "test_semantic_backlog.SemanticTests.test_injection_or_trailing_text_holds",
+      "status": "ok",
+      "test": "test_injection_or_trailing_text_holds"
+    },
+    {
+      "class": "test_semantic_backlog.SemanticTests.test_internal_contradiction_permitted_prohibited",
+      "status": "ok",
+      "test": "test_internal_contradiction_permitted_prohibited"
+    },
+    {
+      "class": "test_semantic_backlog.SemanticTests.test_internal_contradiction_required_prohibited",
+      "status": "ok",
+      "test": "test_internal_contradiction_required_prohibited"
+    },
+    {
+      "class": "test_semantic_backlog.SemanticTests.test_item_binding_mismatch_holds",
+      "status": "ok",
+      "test": "test_item_binding_mismatch_holds"
+    },
+    {
+      "class": "test_semantic_backlog.SemanticTests.test_model_bad_json_duplicate_keys_schema_binding",
+      "status": "ok",
+      "test": "test_model_bad_json_duplicate_keys_schema_binding"
+    },
+    {
+      "class": "test_semantic_backlog.SemanticTests.test_model_drift_wrong_modality",
+      "status": "ok",
+      "test": "test_model_drift_wrong_modality"
+    },
+    {
+      "class": "test_semantic_backlog.SemanticTests.test_model_empty_claims_hold",
+      "status": "ok",
+      "test": "test_model_empty_claims_hold"
+    },
+    {
+      "class": "test_semantic_backlog.SemanticTests.test_model_hallucination",
+      "status": "ok",
+      "test": "test_model_hallucination"
+    },
+    {
+      "class": "test_semantic_backlog.SemanticTests.test_model_negation_flip",
+      "status": "ok",
+      "test": "test_model_negation_flip"
+    },
+    {
+      "class": "test_semantic_backlog.SemanticTests.test_model_omission",
+      "status": "ok",
+      "test": "test_model_omission"
+    },
+    {
+      "class": "test_semantic_backlog.SemanticTests.test_model_unknown_fields_or_values_hold",
+      "status": "ok",
+      "test": "test_model_unknown_fields_or_values_hold"
+    },
+    {
+      "class": "test_semantic_backlog.SemanticTests.test_model_variation_same_meaning_different_receipt",
+      "status": "ok",
+      "test": "test_model_variation_same_meaning_different_receipt"
+    },
+    {
+      "class": "test_semantic_backlog.SemanticTests.test_new_revision_same_meaning_allowed",
+      "status": "ok",
+      "test": "test_new_revision_same_meaning_allowed"
+    },
+    {
+      "class": "test_semantic_backlog.SemanticTests.test_new_run_same_source_allowed",
+      "status": "ok",
+      "test": "test_new_run_same_source_allowed"
+    },
+    {
+      "class": "test_semantic_backlog.SemanticTests.test_opposite_different_scope_not_contradiction",
+      "status": "ok",
+      "test": "test_opposite_different_scope_not_contradiction"
+    },
+    {
+      "class": "test_semantic_backlog.SemanticTests.test_paraphrase_semantic_match_raw_and_receipt_differ",
+      "status": "ok",
+      "test": "test_paraphrase_semantic_match_raw_and_receipt_differ"
+    },
+    {
+      "class": "test_semantic_backlog.SemanticTests.test_provenance_exact_bytes_spans_metadata",
+      "status": "ok",
+      "test": "test_provenance_exact_bytes_spans_metadata"
+    },
+    {
+      "class": "test_semantic_backlog.SemanticTests.test_receipt_survives_json_key_reordering",
+      "status": "ok",
+      "test": "test_receipt_survives_json_key_reordering"
+    },
+    {
+      "class": "test_semantic_backlog.SemanticTests.test_reordered_claims_and_sentence_templates",
+      "status": "ok",
+      "test": "test_reordered_claims_and_sentence_templates"
+    },
+    {
+      "class": "test_semantic_backlog.SemanticTests.test_run_id_reuse_conflict",
+      "status": "ok",
+      "test": "test_run_id_reuse_conflict"
+    },
+    {
+      "class": "test_semantic_backlog.SemanticTests.test_source_limits",
+      "status": "ok",
+      "test": "test_source_limits"
+    },
+    {
+      "class": "test_semantic_backlog.SemanticTests.test_source_revision_reuse_conflict",
+      "status": "ok",
+      "test": "test_source_revision_reuse_conflict"
+    },
+    {
+      "class": "test_semantic_backlog.SemanticTests.test_strict_json_rejects_duplicate_keys_and_bad_numbers",
+      "status": "ok",
+      "test": "test_strict_json_rejects_duplicate_keys_and_bad_numbers"
+    },
+    {
+      "class": "test_semantic_backlog.SemanticTests.test_tampered_authority_resealed_rejected",
+      "status": "ok",
+      "test": "test_tampered_authority_resealed_rejected"
+    },
+    {
+      "class": "test_semantic_backlog.SemanticTests.test_tampered_evidence_offset_resealed_rejected",
+      "status": "ok",
+      "test": "test_tampered_evidence_offset_resealed_rejected"
+    },
+    {
+      "class": "test_semantic_backlog.SemanticTests.test_tampered_policy_resealed_rejected",
+      "status": "ok",
+      "test": "test_tampered_policy_resealed_rejected"
+    },
+    {
+      "class": "test_semantic_backlog.SemanticTests.test_tampered_semantic_hash_rejected_even_if_resealed",
+      "status": "ok",
+      "test": "test_tampered_semantic_hash_rejected_even_if_resealed"
+    },
+    {
+      "class": "test_semantic_backlog.SemanticTests.test_tampering_original_source_model_or_metadata_rejected",
+      "status": "ok",
+      "test": "test_tampering_original_source_model_or_metadata_rejected"
+    },
+    {
+      "class": "test_semantic_backlog.SemanticTests.test_three_grammar_templates",
+      "status": "ok",
+      "test": "test_three_grammar_templates"
+    },
+    {
+      "class": "test_semantic_backlog.SemanticTests.test_unicode_and_control_characters_hold",
+      "status": "ok",
+      "test": "test_unicode_and_control_characters_hold"
+    },
+    {
+      "class": "test_semantic_backlog.SemanticTests.test_unknown_exception_and_qualifier_hold",
+      "status": "ok",
+      "test": "test_unknown_exception_and_qualifier_hold"
+    },
+    {
+      "class": "test_semantic_backlog.SemanticTests.test_unsupported_model_kind_rejected",
+      "status": "ok",
+      "test": "test_unsupported_model_kind_rejected"
+    },
+    {
+      "class": "test_semantic_backlog.SemanticTests.test_wrong_baseline_anchor_blocks_comparison",
+      "status": "ok",
+      "test": "test_wrong_baseline_anchor_blocks_comparison"
+    }
+  ],
+  "tests": 62
+}
