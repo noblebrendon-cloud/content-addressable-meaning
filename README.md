@@ -47,6 +47,8 @@ A match gives a reviewer a reason to compare two records. It does not establish 
 
 ## Citation and rights
 
-Coleman, Brendon R. (2026). *Content-Addressable Meaning* (Version 0.1.0) [Research software]. https://brendonrcoleman.com/public-architecture/content-addressable-meaning/
+Coleman, Brendon R. (2026). *Content-Addressable Meaning* (Version 0.1.0) [Research software]. Zenodo. https://doi.org/10.5281/zenodo.25315015
+
+[Archive of all versions](https://doi.org/10.5281/zenodo.25315014) · [GitHub release](https://github.com/noblebrendon-cloud/content-addressable-meaning/releases/tag/v0.1.0)
 
 Copyright © 2026 Brendon R. Coleman. All rights reserved. See [RIGHTS.txt](RIGHTS.txt).

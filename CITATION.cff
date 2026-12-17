@@ -25,3 +25,15 @@ keywords:
   - provenance
   - semantic normalization
   - reproducibility
+doi: "10.5281/zenodo.25315014"
+repository-code: "https://github.com/noblebrendon-cloud/content-addressable-meaning"
+preferred-citation:
+  type: software
+  title: "Content-Addressable Meaning"
+  authors:
+    - family-names: Coleman
+      given-names: Brendon R.
+  version: "0.1.0"
+  date-released: "2026-12-16"
+  doi: "10.5281/zenodo.25315015"
+  url: "https://doi.org/10.5281/zenodo.25315015"
